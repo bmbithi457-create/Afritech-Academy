@@ -1,0 +1,308 @@
+{% extends "base.html" %}
+
+<!-- ================= PAGE TITLE ================= -->
+{% block title %}
+AfriTech Academy
+{% endblock %}
+
+<!-- ================= PAGE CSS ================= -->
+{% block styles %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/styles.css') }}">
+{% endblock %}
+
+<!-- ================= PAGE CONTENT ================= -->
+{% block content %}
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+
+    <div class="hero-container">
+
+        <!-- HERO TEXT -->
+        <div class="hero-text">
+
+            <h1>
+                Build Your Tech Career With AfriTech Academy
+            </h1>
+
+            <p>
+                Learn in-demand tech skills through hands-on projects,
+                mentorship, and real-world experience.
+            </p>
+
+            <p>
+                Master software development, AI, cloud computing,
+                cybersecurity, and modern digital innovation.
+            </p>
+
+            <!-- BUTTONS -->
+            <div class="hero-buttons">
+
+                <a href="{{ url_for('register') }}"
+                   class="btn primary">
+                    Get Started
+                </a>
+
+                <a href="{{ url_for('courses') }}"
+                   class="btn secondary">
+                    Explore Courses
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- HERO IMAGE -->
+        <div class="hero-image">
+
+            <img src="{{ url_for('static', filename='images/hero.jpg') }}"
+                 alt="AfriTech Students Learning">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= STATS SECTION ================= -->
+<section class="stats">
+
+    <div class="stats-container">
+
+        <div class="stat-box">
+            <h2>500+</h2>
+            <p>Students Enrolled</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>20+</h2>
+            <p>Courses Available</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>10+</h2>
+            <p>Expert Mentors</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>95%</h2>
+            <p>Completion Rate</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURES SECTION ================= -->
+<section class="features">
+
+    <div class="section-header">
+
+        <h2>Why Choose AfriTech Academy?</h2>
+
+        <p>
+            We provide practical and industry-focused learning
+            designed to help students succeed in tech careers.
+        </p>
+
+    </div>
+
+    <div class="features-grid">
+
+        <!-- FEATURE 1 -->
+        <div class="feature-card">
+
+            <h3>💻 Practical Learning</h3>
+
+            <p>
+                Build real-world projects using modern technologies
+                and industry-standard tools.
+            </p>
+
+        </div>
+
+        <!-- FEATURE 2 -->
+        <div class="feature-card">
+
+            <h3>🧑‍🏫 Expert Mentorship</h3>
+
+            <p>
+                Learn directly from experienced developers,
+                engineers, and tech mentors.
+            </p>
+
+        </div>
+
+        <!-- FEATURE 3 -->
+        <div class="feature-card">
+
+            <h3>🚀 Career Growth</h3>
+
+            <p>
+                Gain job-ready skills and prepare for opportunities
+                in the global technology industry.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROGRAMS SECTION ================= -->
+<section class="programs">
+
+    <div class="section-header">
+
+        <h2>Explore Learning Programs</h2>
+
+        <p>
+            Choose from beginner-friendly and advanced programs
+            designed for future tech professionals.
+        </p>
+
+    </div>
+
+    <div class="course-grid">
+
+        <!-- FRONTEND -->
+        <div class="course-card">
+
+            <img src="{{ url_for('static', filename='images/frontend.jpg') }}"
+                 alt="Frontend Development">
+
+            <div class="course-content">
+
+                <h3>Frontend Development</h3>
+
+                <p>
+                    Learn HTML, CSS, JavaScript,
+                    responsive design, and UI development.
+                </p>
+
+                <a href="{{ url_for('programs') }}"
+                   class="btn small">
+                    View Program
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- BACKEND -->
+        <div class="course-card">
+
+            <img src="{{ url_for('static', filename='images/backend.jpg') }}"
+                 alt="Backend Development">
+
+            <div class="course-content">
+
+                <h3>Backend Development</h3>
+
+                <p>
+                    Build APIs and scalable web applications
+                    using Python, Flask, and databases.
+                </p>
+
+                <a href="{{ url_for('programs') }}"
+                   class="btn small">
+                    View Program
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- DATA AI -->
+        <div class="course-card">
+
+            <img src="{{ url_for('static', filename='images/data-ai.jpg') }}"
+                 alt="Data Science and AI">
+
+            <div class="course-content">
+
+                <h3>Data Science & AI</h3>
+
+                <p>
+                    Analyze data, create machine learning models,
+                    and build AI-powered applications.
+                </p>
+
+                <a href="{{ url_for('programs') }}"
+                   class="btn small">
+                    View Program
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COMMUNITY SECTION ================= -->
+<section class="community">
+
+    <div class="community-container">
+
+        <!-- IMAGE -->
+        <div class="community-image">
+
+            <img src="{{ url_for('static', filename='images/community.jpg') }}"
+                 alt="AfriTech Community">
+
+        </div>
+
+        <!-- TEXT -->
+        <div class="community-text">
+
+            <h2>Join a Growing Tech Community</h2>
+
+            <p>
+                Connect with learners, mentors, and developers
+                across Africa. Collaborate on projects,
+                attend coding sessions, and grow your network.
+            </p>
+
+            <a href="{{ url_for('register') }}"
+               class="btn primary">
+                Become a Student
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA SECTION ================= -->
+<section class="cta">
+
+    <div class="cta-content">
+
+        <h2>Start Learning Today</h2>
+
+        <p>
+            Your journey into software development and
+            digital innovation begins here.
+        </p>
+
+        <a href="{{ url_for('register') }}"
+           class="btn primary">
+            Join AfriTech Academy
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}

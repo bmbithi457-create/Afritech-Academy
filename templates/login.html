@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+
+{% block title %}
+Login | AfriTech Academy
+{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/login.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="auth-page">
+
+    <div class="auth-container">
+
+        <!-- ================= LEFT PANEL ================= -->
+        <div class="auth-left">
+
+            <div class="auth-brand">
+                <h1>AfriTech Academy</h1>
+                <p>Your gateway to software development, AI & tech careers.</p>
+            </div>
+
+            <div class="auth-benefits">
+
+                <h3>Why learn with us?</h3>
+
+                <ul>
+                    <li>🚀 Build real-world projects</li>
+                    <li>👨‍🏫 Learn from industry mentors</li>
+                    <li>📈 Track your learning progress</li>
+                    <li>💼 Job-ready tech skills</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- ================= RIGHT PANEL ================= -->
+        <div class="auth-right">
+
+            <div class="auth-card">
+
+                <h2>Welcome Back</h2>
+                <p class="subtitle">Login to continue your learning journey</p>
+
+                <form method="POST" action="{{ url_for('login') }}">
+
+                    <!-- EMAIL -->
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email"
+                               name="email"
+                               placeholder="you@example.com"
+                               required>
+                    </div>
+
+                    <!-- PASSWORD -->
+                    <div class="form-group">
+                        <label>Password</label>
+
+                        <div class="password-box">
+
+                            <input type="password"
+                                   name="password"
+                                   id="password"
+                                   placeholder="Enter your password"
+                                   required>
+
+                            <button type="button"
+                                    class="toggle-btn"
+                                    onclick="togglePassword()">
+                                Show
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- OPTIONS -->
+                    <div class="form-options">
+
+                        <label class="remember">
+                            <input type="checkbox" name="remember">
+                            Remember me
+                        </label>
+
+                        <a href="#" class="forgot">
+                            Forgot password?
+                        </a>
+
+                    </div>
+
+                    <!-- BUTTON -->
+                    <button type="submit" class="btn primary full-width">
+                        Login
+                    </button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="{{ url_for('register') }}">Create account</a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
